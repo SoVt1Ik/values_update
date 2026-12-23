@@ -1,42 +1,42 @@
 {
   "Bee Cub": {
-    "value": "215-225",
+    "value": "185-200",
     "category": "Cub Skins"
   },
   "Snow Cub": {
-    "value": "115-125",
+    "value": "100-110",
     "category": "Cub Skins"
   },
   "Peppermint Cub": {
-    "value": "105-115",
+    "value": "90-100",
     "category": "Cub Skins"
   },
   "Gloomy Cub": {
-    "value": "54-58",
+    "value": "48-52",
     "category": "Cub Skins"
   },
   "Noob Cub": {
-    "value": "38-42",
+    "value": "36-40",
     "category": "Cub Skins"
   },
   "Gingerbread Cub": {
-    "value": "31-33",
-    "category": "Cub Skins"
-  },
-  "Petal Cub": {
     "value": "27-29",
     "category": "Cub Skins"
   },
-  "Doodle Cub": {
-    "value": "17-19",
+  "Petal Cub": {
+    "value": "24-26",
     "category": "Cub Skins"
   },
-  "Brown Cub": {
+  "Doodle Cub": {
     "value": "16-18",
     "category": "Cub Skins"
   },
+  "Brown Cub": {
+    "value": "14-16",
+    "category": "Cub Skins"
+  },
   "Stick Cub": {
-    "value": "11-12",
+    "value": "9.5-10.5",
     "category": "Cub Skins"
   },
   "Star Cub": {
@@ -44,19 +44,19 @@
     "category": "Cub Skins"
   },
   "Robo Cub": {
-    "value": "7.5-8",
+    "value": "7-7.5",
     "category": "Cub Skins"
   },
   "Icy Crowned Hive Skin": {
-    "value": "35-38",
+    "value": "32-35",
     "category": "Hive Skins"
   },
   "Wavy Purple Hive Skin": {
-    "value": "20-22",
+    "value": "18-20",
     "category": "Hive Skins"
   },
   "Doodle Hive Skin": {
-    "value": "8-9",
+    "value": "7-8",
     "category": "Hive Skins"
   },
   "Wavy Cyan Hive Skin": {
@@ -96,27 +96,27 @@
     "category": "Hive Skins"
   },
   "Offline Voucher": {
-    "value": "24-27",
+    "value": "22-25",
     "category": "Vouchers"
   },
   "Bear Bee Voucher": {
-    "value": "9-9.5",
+    "value": "8-8.5",
     "category": "Vouchers"
   },
   "Cub Buddy Voucher": {
-    "value": "7-7.25",
-    "category": "Vouchers"
-  },
-  "Bee Gather Voucher": {
     "value": "6-6.25",
     "category": "Vouchers"
   },
+  "Bee Gather Voucher": {
+    "value": "5-5.25",
+    "category": "Vouchers"
+  },
   "Convert Speed Voucher": {
-    "value": "3.75-4",
+    "value": "3.25-3.5",
     "category": "Vouchers"
   },
   "Ticket Voucher": {
-    "value": "0.9-1",
+    "value": "0.8-0.9",
     "category": "Vouchers"
   },
   "Round Basic Bee": {
@@ -188,7 +188,7 @@
     "category": "Bees"
   },
   "Stranded Sun Bear": {
-    "value": "14-15",
+    "value": "13-14",
     "category": "Bears"
   },
   "Glowering Gummy Bear": {
@@ -196,7 +196,7 @@
     "category": "Bears"
   },
   "Sitting Mother Bear": {
-    "value": "1.5-2",
+    "value": "1-1.5",
     "category": "Bears"
   },
   "Shy Brown Bear": {
@@ -316,15 +316,15 @@
     "category": "Mobs"
   },
   "Nessie": {
-    "value": "35-40",
+    "value": "32-37",
     "category": "Art"
   },
   "Ionic Column Base": {
-    "value": "20-22",
+    "value": "19-21",
     "category": "Art"
   },
   "Ionic Column Top": {
-    "value": "20-22",
+    "value": "19-21",
     "category": "Art"
   },
   "Ionic Column Middle": {
@@ -364,31 +364,31 @@
     "category": "Art"
   },
   "Royal Symbol": {
-    "value": "9-10",
+    "value": "8-9",
     "category": "Gems"
   },
   "Left Gold Swirl Fleuron": {
-    "value": "1.5-2",
+    "value": "1-1.25",
     "category": "Gems"
   },
   "Left Mythic Gem Fleuron": {
-    "value": "1.5-2",
+    "value": "1-1.25",
     "category": "Gems"
   },
   "Left Shining Diamond Fleuron": {
-    "value": "1.5-2",
+    "value": "1-1.25",
     "category": "Gems"
   },
   "Right Gold Swirl Fleuron": {
-    "value": "1.5-2",
+    "value": "1-1.25",
     "category": "Gems"
   },
   "Right Mythic Gem Fleuron": {
-    "value": "1.5-2",
+    "value": "1-1.25",
     "category": "Gems"
   },
   "Right Shining Diamond Fleuron": {
-    "value": "1.5-2",
+    "value": "1-1.25",
     "category": "Gems"
   },
   "Royal Bear": {
@@ -748,12 +748,12 @@
     "category": "Beesmas"
   },
   "Debug Wax": {
-    "value": "≥260",
+    "value": "≥230.5",
     "category": "Services",
     "note": "Bee Cub + Noob Cub"
   },
   "Glitched Drives (1x)": {
-    "value": "2.5-3",
+    "value": "2-2.5",
     "category": "Services"
   },
   "Tadpole Alt (24 Hours)": {
@@ -772,7 +772,7 @@
     "value": 1,
     "category": "Services"
   },
-  "Colored Drives (9-10x)": {
+  "Colored Drives (10-15x)": {
     "value": 1,
     "category": "Services"
   },
@@ -780,7 +780,7 @@
     "value": 1,
     "category": "Services"
   },
-  "Sprouts (50-55x)": {
+  "Sprouts (45-55x)": {
     "value": 1,
     "category": "Services"
   },
@@ -1199,5 +1199,9 @@
   "Virgo Star Sign": {
     "value": 1,
     "category": "Star Signs"
+  },
+  "Smoking PoP (Planter Of Plenty)": {
+    "category": "Services",
+    "value": "0.75-1"
   }
 }
