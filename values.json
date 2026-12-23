@@ -1,0 +1,1203 @@
+{
+  "Bee Cub": {
+    "value": "215-225",
+    "category": "Cub Skins"
+  },
+  "Snow Cub": {
+    "value": "115-125",
+    "category": "Cub Skins"
+  },
+  "Peppermint Cub": {
+    "value": "105-115",
+    "category": "Cub Skins"
+  },
+  "Gloomy Cub": {
+    "value": "54-58",
+    "category": "Cub Skins"
+  },
+  "Noob Cub": {
+    "value": "38-42",
+    "category": "Cub Skins"
+  },
+  "Gingerbread Cub": {
+    "value": "31-33",
+    "category": "Cub Skins"
+  },
+  "Petal Cub": {
+    "value": "27-29",
+    "category": "Cub Skins"
+  },
+  "Doodle Cub": {
+    "value": "17-19",
+    "category": "Cub Skins"
+  },
+  "Brown Cub": {
+    "value": "16-18",
+    "category": "Cub Skins"
+  },
+  "Stick Cub": {
+    "value": "11-12",
+    "category": "Cub Skins"
+  },
+  "Star Cub": {
+    "value": "8.5-9",
+    "category": "Cub Skins"
+  },
+  "Robo Cub": {
+    "value": "7.5-8",
+    "category": "Cub Skins"
+  },
+  "Icy Crowned Hive Skin": {
+    "value": "35-38",
+    "category": "Hive Skins"
+  },
+  "Wavy Purple Hive Skin": {
+    "value": "20-22",
+    "category": "Hive Skins"
+  },
+  "Doodle Hive Skin": {
+    "value": "8-9",
+    "category": "Hive Skins"
+  },
+  "Wavy Cyan Hive Skin": {
+    "value": "1.5-2",
+    "category": "Hive Skins"
+  },
+  "Wavy Gold Hive Skin": {
+    "value": "0.75-1",
+    "category": "Hive Skins"
+  },
+  "Wavy Festive Hive Skin": {
+    "value": "0.25-0.33",
+    "category": "Hive Skins"
+  },
+  "Black Hive Skin": {
+    "value": "0.1-0.15",
+    "category": "Hive Skins"
+  },
+  "White Hive Skin": {
+    "value": "0.1-0.15",
+    "category": "Hive Skins"
+  },
+  "Blue Hive Skin": {
+    "value": "0.05-0.1",
+    "category": "Hive Skins"
+  },
+  "Green Hive Skin": {
+    "value": "0.05-0.1",
+    "category": "Hive Skins"
+  },
+  "Pink Hive Skin": {
+    "value": "0.05-0.1",
+    "category": "Hive Skins"
+  },
+  "Red Hive Skin": {
+    "value": "0.05-0.1",
+    "category": "Hive Skins"
+  },
+  "Offline Voucher": {
+    "value": "24-27",
+    "category": "Vouchers"
+  },
+  "Bear Bee Voucher": {
+    "value": "9-9.5",
+    "category": "Vouchers"
+  },
+  "Cub Buddy Voucher": {
+    "value": "7-7.25",
+    "category": "Vouchers"
+  },
+  "Bee Gather Voucher": {
+    "value": "6-6.25",
+    "category": "Vouchers"
+  },
+  "Convert Speed Voucher": {
+    "value": "3.75-4",
+    "category": "Vouchers"
+  },
+  "Ticket Voucher": {
+    "value": "0.9-1",
+    "category": "Vouchers"
+  },
+  "Round Basic Bee": {
+    "value": "5.5-6",
+    "category": "Bees"
+  },
+  "Bear Bee Offer": {
+    "value": "2-2.5",
+    "category": "Bees"
+  },
+  "Tabby From Behind": {
+    "value": "1.5-2",
+    "category": "Bees"
+  },
+  "Drooping Stubborn Bee": {
+    "value": "0.33-0.5",
+    "category": "Bees"
+  },
+  "Flying Photon Bee": {
+    "value": "0.33-0.5",
+    "category": "Bees"
+  },
+  "Wobbly Looker Bee": {
+    "value": "0.33-0.5",
+    "category": "Bees"
+  },
+  "4-Pronged Vector Bee": {
+    "value": "0.25-0.33",
+    "category": "Bees"
+  },
+  "Precise Eye": {
+    "value": "0.25-0.33",
+    "category": "Bees"
+  },
+  "Diamond Diamond Bee": {
+    "value": "0.2-0.25",
+    "category": "Bees"
+  },
+  "Shocked Hive Slot": {
+    "value": "0.2-0.25",
+    "category": "Bees"
+  },
+  "Flying Brave Bee": {
+    "value": "0.15-0.2",
+    "category": "Bees"
+  },
+  "Flying Ninja Bee": {
+    "value": "0.15-0.2",
+    "category": "Bees"
+  },
+  "Flying Rad Bee": {
+    "value": "0.15-0.2",
+    "category": "Bees"
+  },
+  "Tabby Scratch": {
+    "value": "0.15-0.2",
+    "category": "Bees"
+  },
+  "Blob Bumble": {
+    "value": "0.1-0.15",
+    "category": "Bees"
+  },
+  "Round Rascal Bee": {
+    "value": "0.1-0.15",
+    "category": "Bees"
+  },
+  "Fuzz Bomb": {
+    "value": "0.05-0.08",
+    "category": "Bees"
+  },
+  "Stranded Sun Bear": {
+    "value": "14-15",
+    "category": "Bears"
+  },
+  "Glowering Gummy Bear": {
+    "value": "12-13",
+    "category": "Bears"
+  },
+  "Sitting Mother Bear": {
+    "value": "1.5-2",
+    "category": "Bears"
+  },
+  "Shy Brown Bear": {
+    "value": "0.5-0.75",
+    "category": "Bears"
+  },
+  "Dapper Bear From Above": {
+    "value": "0.5-0.66",
+    "category": "Bears"
+  },
+  "Sideways Spirit Bear": {
+    "value": "0.33-0.5",
+    "category": "Bears"
+  },
+  "Bomber Bear": {
+    "value": "0.05-0.1",
+    "category": "Bears"
+  },
+  "Squashed Head Bear": {
+    "value": "0.05-0.1",
+    "category": "Bears"
+  },
+  "Stretched Head Bear": {
+    "value": "0.05-0.1",
+    "category": "Bears"
+  },
+  "Chef Hat Polar Bear": {
+    "value": "0.03-0.05",
+    "category": "Bears"
+  },
+  "Honey Bee Bear": {
+    "value": "0.03-0.05",
+    "category": "Bears"
+  },
+  "Panicked Science Bear": {
+    "value": "0.03-0.05",
+    "category": "Bears"
+  },
+  "Sitting Green Shirt Bear": {
+    "value": "0.03-0.05",
+    "category": "Bears"
+  },
+  "Uplooking Bear": {
+    "value": "0.03-0.05",
+    "category": "Bears"
+  },
+  "Small Blue Chick": {
+    "value": "0.33-0.5",
+    "category": "Mobs"
+  },
+  "Walking Stick Nymph": {
+    "value": "0.25-0.33",
+    "category": "Mobs"
+  },
+  "Blue Triangle Critter": {
+    "value": "0.15-0.2",
+    "category": "Mobs"
+  },
+  "Orange Leg Critter": {
+    "value": "0.15-0.2",
+    "category": "Mobs"
+  },
+  "Purple Pointed Critter": {
+    "value": "0.15-0.2",
+    "category": "Mobs"
+  },
+  "Round Green Critter": {
+    "value": "0.15-0.2",
+    "category": "Mobs"
+  },
+  "Standing Bean Bug": {
+    "value": "0.15-0.2",
+    "category": "Mobs"
+  },
+  "Flying Magenta Critter": {
+    "value": "0.05-0.1",
+    "category": "Mobs"
+  },
+  "Forward Facing Spider": {
+    "value": "0.05-0.1",
+    "category": "Mobs"
+  },
+  "Left Facing Ant": {
+    "value": "0.05-0.1",
+    "category": "Mobs"
+  },
+  "Little Scorpion": {
+    "value": "0.05-0.1",
+    "category": "Mobs"
+  },
+  "Right Facing Stump Snail": {
+    "value": "0.05-0.1",
+    "category": "Mobs"
+  },
+  "Coiled Snake": {
+    "value": "0.03-0.05",
+    "category": "Mobs"
+  },
+  "Forward Facing Aphid": {
+    "value": "0.03-0.05",
+    "category": "Mobs"
+  },
+  "Happy Fish": {
+    "value": "0.03-0.05",
+    "category": "Mobs"
+  },
+  "Menacing Mantis": {
+    "value": "0.03-0.05",
+    "category": "Mobs"
+  },
+  "Standing Caterpillar": {
+    "value": "0.03-0.05",
+    "category": "Mobs"
+  },
+  "Tadpole": {
+    "value": "0.03-0.05",
+    "category": "Mobs"
+  },
+  "Nessie": {
+    "value": "35-40",
+    "category": "Art"
+  },
+  "Ionic Column Base": {
+    "value": "20-22",
+    "category": "Art"
+  },
+  "Ionic Column Top": {
+    "value": "20-22",
+    "category": "Art"
+  },
+  "Ionic Column Middle": {
+    "value": "5-6",
+    "category": "Art"
+  },
+  "Abstract Color Painting": {
+    "value": "3.5-4",
+    "category": "Art"
+  },
+  "Pearl Girl": {
+    "value": "0.5-1",
+    "category": "Art"
+  },
+  "Banana Painting": {
+    "value": "0.25-0.33",
+    "category": "Art"
+  },
+  "Prism Painting": {
+    "value": "0.25-0.33",
+    "category": "Art"
+  },
+  "Orange Green Tri Deco": {
+    "value": "0.15-0.2",
+    "category": "Art"
+  },
+  "Orange Step Array": {
+    "value": "0.1-0.15",
+    "category": "Art"
+  },
+  "Moai": {
+    "value": "0.05-0.1",
+    "category": "Art"
+  },
+  "Red Doodle Person": {
+    "value": "0-0.05",
+    "category": "Art"
+  },
+  "Royal Symbol": {
+    "value": "9-10",
+    "category": "Gems"
+  },
+  "Left Gold Swirl Fleuron": {
+    "value": "1.5-2",
+    "category": "Gems"
+  },
+  "Left Mythic Gem Fleuron": {
+    "value": "1.5-2",
+    "category": "Gems"
+  },
+  "Left Shining Diamond Fleuron": {
+    "value": "1.5-2",
+    "category": "Gems"
+  },
+  "Right Gold Swirl Fleuron": {
+    "value": "1.5-2",
+    "category": "Gems"
+  },
+  "Right Mythic Gem Fleuron": {
+    "value": "1.5-2",
+    "category": "Gems"
+  },
+  "Right Shining Diamond Fleuron": {
+    "value": "1.5-2",
+    "category": "Gems"
+  },
+  "Royal Bear": {
+    "value": "0.25-0.33",
+    "category": "Gems"
+  },
+  "Mythic M": {
+    "value": "0.15-0.2",
+    "category": "Gems"
+  },
+  "Purple Fleuron": {
+    "value": "0.15-0.2",
+    "category": "Gems"
+  },
+  "Cyan Decorative Border": {
+    "value": "0.05-0.1",
+    "category": "Gems"
+  },
+  "Blue And Green Marble": {
+    "value": "0-0.05",
+    "category": "Gems"
+  },
+  "Diamond Cluster": {
+    "value": "0-0.05",
+    "category": "Gems"
+  },
+  "Diamond Trim": {
+    "value": "0-0.05",
+    "category": "Gems"
+  },
+  "Orange Swirled Marble": {
+    "value": "0-0.05",
+    "category": "Gems"
+  },
+  "Yellow Swirled Marble": {
+    "value": "0-0.05",
+    "category": "Gems"
+  },
+  "Comforting Nectar Icon": {
+    "value": "0.25-0.33",
+    "category": "Nectar Icons"
+  },
+  "Invigorating Nectar Icon": {
+    "value": "0.25-0.33",
+    "category": "Nectar Icons"
+  },
+  "Motivating Nectar Icon": {
+    "value": "0.25-0.33",
+    "category": "Nectar Icons"
+  },
+  "Refreshing Nectar Icon": {
+    "value": "0.25-0.33",
+    "category": "Nectar Icons"
+  },
+  "Satisfying Nectar Icon": {
+    "value": "0.25-0.33",
+    "category": "Nectar Icons"
+  },
+  "Purple 4-Point Flower": {
+    "value": "0.25-0.33",
+    "category": "Flowers"
+  },
+  "Small Dandelion": {
+    "value": "0.03-0.05",
+    "category": "Flowers"
+  },
+  "Small Pink Tulip": {
+    "value": "0.03-0.05",
+    "category": "Flowers"
+  },
+  "Small Tickseed": {
+    "value": "0.03-0.05",
+    "category": "Flowers"
+  },
+  "Small White Daisy": {
+    "value": "0.03-0.05",
+    "category": "Flowers"
+  },
+  "Prismatic Mushroom": {
+    "value": "0.75-1",
+    "category": "Mushrooms"
+  },
+  "Chanterelle Mushroom": {
+    "value": "0.15-0.2",
+    "category": "Mushrooms"
+  },
+  "Morel Mushroom": {
+    "value": "0.15-0.2",
+    "category": "Mushrooms"
+  },
+  "Oiler Mushroom": {
+    "value": "0.15-0.2",
+    "category": "Mushrooms"
+  },
+  "Shiitake Mushroom": {
+    "value": "0.15-0.2",
+    "category": "Mushrooms"
+  },
+  "Black Truffle Mushroom": {
+    "value": "0.1-0.15",
+    "category": "Mushrooms"
+  },
+  "Fly Agaric Mushroom": {
+    "value": "0.05-0.1",
+    "category": "Mushrooms"
+  },
+  "Porcini Mushroom": {
+    "value": "0.05-0.1",
+    "category": "Mushrooms"
+  },
+  "White Button Mushroom": {
+    "value": "0.03-0.05",
+    "category": "Mushrooms"
+  },
+  "Spore Covered Puffshroom": {
+    "value": "0-0.03",
+    "category": "Mushrooms"
+  },
+  "Blowing Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Cordate Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Cunate Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Elliptic Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Hastate Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Lanceolate Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Lyrate Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Oblique Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Reniform Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Rhomboid Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Spatulate Leaf": {
+    "value": "0-0.03",
+    "category": "Leaves"
+  },
+  "Gummyballer": {
+    "value": "0.25-0.33",
+    "category": "Tools"
+  },
+  "Clippers": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Electro-Magnet": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Magnet": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Pulsar": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Rake": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Scissors": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Scooper": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Scythe": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Spark Staff": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Super-Scooper": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Vacuum": {
+    "value": "0.2-0.25",
+    "category": "Tools"
+  },
+  "Honey Dipper": {
+    "value": "0.15-0.2",
+    "category": "Tools"
+  },
+  "Golden Rake": {
+    "value": "0.1-0.15",
+    "category": "Tools"
+  },
+  "Bubble Wand": {
+    "value": "0.05-0.1",
+    "category": "Tools"
+  },
+  "Dark Scythe": {
+    "value": "0.03-0.05",
+    "category": "Tools"
+  },
+  "Porcelain Dipper": {
+    "value": "0.03-0.05",
+    "category": "Tools"
+  },
+  "Tide Popper": {
+    "value": "0.03-0.05",
+    "category": "Tools"
+  },
+  "Petal Wand": {
+    "value": "0-0.03",
+    "category": "Tools"
+  },
+  "Pepper Patch Stamp": {
+    "value": "2.5-3",
+    "category": "Stamps"
+  },
+  "Pine Tree Forest Stamp": {
+    "value": "2.5-3",
+    "category": "Stamps"
+  },
+  "Rose Field Stamp": {
+    "value": "0.5-0.75",
+    "category": "Stamps"
+  },
+  "Spider Field Stamp": {
+    "value": "0.5-0.75",
+    "category": "Stamps"
+  },
+  "Bamboo Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Blue Flower Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Cactus Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Clover Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Coconut Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Dandelion Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Mountain Top Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Mushroom Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Pineapple Patch Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Pumpkin Patch Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Strawberry Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Stump Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Sunflower Field Stamp": {
+    "value": "0.33-0.5",
+    "category": "Stamps"
+  },
+  "Hub Field Stamp": {
+    "value": "0.25-0.33",
+    "category": "Stamps"
+  },
+  "Ant Field Stamp": {
+    "value": "0.2-0.25",
+    "category": "Stamps"
+  },
+  "Flying Festive Bee": {
+    "value": "0.75-1",
+    "category": "Beesmas"
+  },
+  "Party Robo Bear": {
+    "value": "0.75-1",
+    "category": "Beesmas"
+  },
+  "Festive Pea": {
+    "value": "0.33-0.5",
+    "category": "Beesmas"
+  },
+  "Festive Pufferfish": {
+    "value": "0.2-0.25",
+    "category": "Beesmas"
+  },
+  "Blue Beesmas Light": {
+    "value": "0.1-0.15",
+    "category": "Beesmas"
+  },
+  "Green Beesmas Light": {
+    "value": "0.1-0.15",
+    "category": "Beesmas"
+  },
+  "Red Beesmas Light": {
+    "value": "0.1-0.15",
+    "category": "Beesmas"
+  },
+  "Yellow Beesmas Light": {
+    "value": "0.1-0.15",
+    "category": "Beesmas"
+  },
+  "Critter In A Stocking": {
+    "value": "0.05-0.1",
+    "category": "Beesmas"
+  },
+  "Flying Bee Bear": {
+    "value": "0-0.03",
+    "category": "Beesmas"
+  },
+  "BBM From Below": {
+    "value": "TBD",
+    "category": "Beesmas"
+  },
+  "Debug Wax": {
+    "value": "≥260",
+    "category": "Services",
+    "note": "Bee Cub + Noob Cub"
+  },
+  "Glitched Drives (1x)": {
+    "value": "2.5-3",
+    "category": "Services"
+  },
+  "Tadpole Alt (24 Hours)": {
+    "value": "2-3",
+    "category": "Services"
+  },
+  "Turpentine": {
+    "value": "1.5-2",
+    "category": "Services"
+  },
+  "Fuzzy Alt (30-45 Minutes)": {
+    "value": "1-1.5",
+    "category": "Services"
+  },
+  "Caustic Waxes (3-4 Waxes)": {
+    "value": 1,
+    "category": "Services"
+  },
+  "Colored Drives (9-10x)": {
+    "value": 1,
+    "category": "Services"
+  },
+  "Nectar Shower Vial (1-2 Vials)": {
+    "value": 1,
+    "category": "Services"
+  },
+  "Sprouts (50-55x)": {
+    "value": 1,
+    "category": "Services"
+  },
+  "Swirled Waxes (3-4 Waxes)": {
+    "value": 1,
+    "category": "Services"
+  },
+  "Gumdroppers (30-45 Minutes)": {
+    "value": "0.75-1",
+    "category": "Services"
+  },
+  "Cyan Hilted Sword": {
+    "value": "4-4.5",
+    "category": "Miscellaneous"
+  },
+  "Wall Crack": {
+    "value": "2-3",
+    "category": "Miscellaneous"
+  },
+  "Eviction": {
+    "value": "1.5-2",
+    "category": "Miscellaneous"
+  },
+  "Auryn": {
+    "value": "1-1.5",
+    "category": "Miscellaneous"
+  },
+  "Tornado": {
+    "value": "0.75-1",
+    "category": "Miscellaneous"
+  },
+  "Glowing Smile": {
+    "value": "0.33-0.5",
+    "category": "Miscellaneous"
+  },
+  "Black Diamond": {
+    "value": "0.33-0.4",
+    "category": "Miscellaneous"
+  },
+  "Black Star": {
+    "value": "0.33-0.4",
+    "category": "Miscellaneous"
+  },
+  "Dark Flame": {
+    "value": "0.33-0.4",
+    "category": "Miscellaneous"
+  },
+  "Cool Backpack": {
+    "value": "0.25-0.33",
+    "category": "Miscellaneous"
+  },
+  "Hourglass": {
+    "value": "0.25-0.33",
+    "category": "Miscellaneous"
+  },
+  "Jack-0-Lantern": {
+    "value": "0.25-0.33",
+    "category": "Miscellaneous"
+  },
+  "Robot Head": {
+    "value": "0.25-0.33",
+    "category": "Miscellaneous"
+  },
+  "Taunting Doodle Person": {
+    "value": "0.25-0.33",
+    "category": "Miscellaneous"
+  },
+  "Yellow Sticky Hand": {
+    "value": "0.25-0.33",
+    "category": "Miscellaneous"
+  },
+  "Cyan Star": {
+    "value": "0.2-0.25",
+    "category": "Miscellaneous"
+  },
+  "Palm Tree": {
+    "value": "0.2-0.25",
+    "category": "Miscellaneous"
+  },
+  "Prehistoric Hand": {
+    "value": "0.2-0.25",
+    "category": "Miscellaneous"
+  },
+  "Shining Star": {
+    "value": "0.2-0.25",
+    "category": "Miscellaneous"
+  },
+  "Shining Halo": {
+    "value": "0.15-0.2",
+    "category": "Miscellaneous"
+  },
+  "Prehistoric Boar": {
+    "value": "0.1-0.15",
+    "category": "Miscellaneous"
+  },
+  "AFK": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Grey Raining Cloud": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Lightning": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Saturn": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Small Shield": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Tiny House": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Waxing Crescent Moon": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Wishbone": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Yellow Left Arrow": {
+    "value": "0.05-0.1",
+    "category": "Miscellaneous"
+  },
+  "Red Wailing Cry": {
+    "value": "0.05-0.08",
+    "category": "Miscellaneous"
+  },
+  "Shrugging Heart": {
+    "value": "0.05-0.08",
+    "category": "Miscellaneous"
+  },
+  "Standing Beekeeper": {
+    "value": "0.05-0.08",
+    "category": "Miscellaneous"
+  },
+  "TNT": {
+    "value": "0.05-0.08",
+    "category": "Miscellaneous"
+  },
+  "Barcode": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Doodle S": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Eighth Note": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Fork And Knife": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Grey Diamond Logo": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Pale Heart": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Peace Sign Hand": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Pink Chair": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Pink Cupcake": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Red Palm Hand": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Silly Tongue": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Simple Mountain": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Small Flame": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Theatrical Intruder": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Thumbs Up Hand": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Triple Exclamation": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "White Flag": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Window": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Yellow Right Arrow": {
+    "value": "0.03-0.05",
+    "category": "Miscellaneous"
+  },
+  "Waving Townsperson": {
+    "value": "0-0.05",
+    "category": "Miscellaneous"
+  },
+  "Alert Icon": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Atom Symbol": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Baseball Swing": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Blue Square": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Built Ship": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Classic Killroy": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Colorful Buttons": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Cop And Robber": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Desperate Booth": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Evil Pig": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Giraffe": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Green Check Mark": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Green Circle": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Green Plus Sign": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Green Sell": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Grey Shape Companion": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Interrobang Block": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Killroy With Hair": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Launching Rocket": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Orphan Dog": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Pizza Delivery Man": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Pyramid": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Red X": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Rhubarb": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Rubber Duck": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Simple Cloud": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Simple Skyscraper": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Simple Sun": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Sprout": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Tough Potato": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Traffic Light": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Yellow Coffee Mug": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Yellow Hi": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Yellow Umbrella": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Yellow Walking Wiggly Person": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Young Elf": {
+    "value": "0-0.03",
+    "category": "Miscellaneous"
+  },
+  "Aquarius Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Aries Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Cancer Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Capricorn Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Gemini Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Leo Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Libra Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Pisces Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Sagittarius Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Scorpio Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Taurus Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  },
+  "Virgo Star Sign": {
+    "value": 1,
+    "category": "Star Signs"
+  }
+}
