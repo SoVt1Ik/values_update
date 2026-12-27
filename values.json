@@ -48,8 +48,16 @@
     "category": "Cub Skins"
   },
   "Icy Crowned Hive Skin": {
-    "value": "32-35",
+    "value": "31-34",
     "category": "Hive Skins"
+  },
+  "Hex Trim Hive Skin": {
+    "category": "Hive Skins",
+    "value": "30-35"
+  },
+  "Black Crowned Hive Skin": {
+    "category": "Hive Skins",
+    "value": "TBD"
   },
   "Wavy Purple Hive Skin": {
     "value": "18-20",
@@ -96,7 +104,7 @@
     "category": "Hive Skins"
   },
   "Offline Voucher": {
-    "value": "22-25",
+    "value": "11-12",
     "category": "Vouchers"
   },
   "Bear Bee Voucher": {
@@ -116,7 +124,7 @@
     "category": "Vouchers"
   },
   "Ticket Voucher": {
-    "value": "0.8-0.9",
+    "value": "0.7-0.8",
     "category": "Vouchers"
   },
   "Round Basic Bee": {
@@ -132,15 +140,15 @@
     "category": "Bees"
   },
   "Drooping Stubborn Bee": {
-    "value": "0.33-0.5",
+    "value": "0.66-1",
     "category": "Bees"
   },
   "Flying Photon Bee": {
-    "value": "0.33-0.5",
+    "value": "0.25-0.33",
     "category": "Bees"
   },
   "Wobbly Looker Bee": {
-    "value": "0.33-0.5",
+    "value": "0.66-1",
     "category": "Bees"
   },
   "4-Pronged Vector Bee": {
@@ -160,15 +168,15 @@
     "category": "Bees"
   },
   "Flying Brave Bee": {
-    "value": "0.15-0.2",
+    "value": "0.66-1",
     "category": "Bees"
   },
   "Flying Ninja Bee": {
-    "value": "0.15-0.2",
+    "value": "0.66-1",
     "category": "Bees"
   },
   "Flying Rad Bee": {
-    "value": "0.15-0.2",
+    "value": "0.66-1",
     "category": "Bees"
   },
   "Tabby Scratch": {
@@ -228,7 +236,7 @@
     "category": "Bears"
   },
   "Honey Bee Bear": {
-    "value": "0.03-0.05",
+    "value": "0.33-0.75",
     "category": "Bears"
   },
   "Panicked Science Bear": {
@@ -248,7 +256,7 @@
     "category": "Mobs"
   },
   "Walking Stick Nymph": {
-    "value": "0.25-0.33",
+    "value": "1-1.5",
     "category": "Mobs"
   },
   "Blue Triangle Critter": {
@@ -316,19 +324,19 @@
     "category": "Mobs"
   },
   "Nessie": {
-    "value": "32-37",
+    "value": "28-32",
     "category": "Art"
   },
   "Ionic Column Base": {
-    "value": "19-21",
+    "value": "15-17",
     "category": "Art"
   },
   "Ionic Column Top": {
-    "value": "19-21",
+    "value": "15-17",
     "category": "Art"
   },
   "Ionic Column Middle": {
-    "value": "5-6",
+    "value": "4-5",
     "category": "Art"
   },
   "Abstract Color Painting": {
@@ -368,19 +376,19 @@
     "category": "Gems"
   },
   "Left Gold Swirl Fleuron": {
-    "value": "1-1.25",
+    "value": "1-1.5",
     "category": "Gems"
   },
   "Left Mythic Gem Fleuron": {
-    "value": "1-1.25",
+    "value": "1-1.5",
     "category": "Gems"
   },
   "Left Shining Diamond Fleuron": {
-    "value": "1-1.25",
+    "value": "1-1.5",
     "category": "Gems"
   },
   "Right Gold Swirl Fleuron": {
-    "value": "1-1.25",
+    "value": "1-1.5",
     "category": "Gems"
   },
   "Right Mythic Gem Fleuron": {
@@ -388,7 +396,7 @@
     "category": "Gems"
   },
   "Right Shining Diamond Fleuron": {
-    "value": "1-1.25",
+    "value": "1-1.5",
     "category": "Gems"
   },
   "Royal Bear": {
@@ -512,43 +520,43 @@
     "category": "Leaves"
   },
   "Cordate Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Cunate Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Elliptic Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Hastate Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Lanceolate Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Lyrate Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Oblique Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Reniform Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Rhomboid Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Spatulate Leaf": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Leaves"
   },
   "Gummyballer": {
@@ -624,75 +632,75 @@
     "category": "Tools"
   },
   "Petal Wand": {
-    "value": "0-0.03",
+    "value": "0.33-0.75",
     "category": "Tools"
   },
   "Pepper Patch Stamp": {
-    "value": "2.5-3",
+    "value": "3-3.5",
     "category": "Stamps"
   },
   "Pine Tree Forest Stamp": {
-    "value": "2.5-3",
+    "value": "3-3.5",
     "category": "Stamps"
   },
   "Rose Field Stamp": {
-    "value": "0.5-0.75",
+    "value": "0.75-1",
     "category": "Stamps"
   },
   "Spider Field Stamp": {
-    "value": "0.5-0.75",
+    "value": "0.75-1",
     "category": "Stamps"
   },
   "Bamboo Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Blue Flower Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Cactus Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Clover Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Coconut Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Dandelion Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Mountain Top Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Mushroom Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Pineapple Patch Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Pumpkin Patch Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Strawberry Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Stump Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Sunflower Field Stamp": {
-    "value": "0.33-0.5",
+    "value": "0.5-0.66",
     "category": "Stamps"
   },
   "Hub Field Stamp": {
@@ -748,9 +756,9 @@
     "category": "Beesmas"
   },
   "Debug Wax": {
-    "value": "≥230.5",
+    "value": "≥192.5",
     "category": "Services",
-    "note": "Bee Cub + Noob Cub"
+    "note": "Bee Cub"
   },
   "Glitched Drives (1x)": {
     "value": "2-2.5",
@@ -821,7 +829,7 @@
     "category": "Miscellaneous"
   },
   "Black Star": {
-    "value": "0.33-0.4",
+    "value": "1-1.25",
     "category": "Miscellaneous"
   },
   "Dark Flame": {
@@ -853,11 +861,11 @@
     "category": "Miscellaneous"
   },
   "Cyan Star": {
-    "value": "0.2-0.25",
+    "value": "1-1.25",
     "category": "Miscellaneous"
   },
   "Palm Tree": {
-    "value": "0.2-0.25",
+    "value": "0.15-0.2",
     "category": "Miscellaneous"
   },
   "Prehistoric Hand": {
@@ -865,11 +873,11 @@
     "category": "Miscellaneous"
   },
   "Shining Star": {
-    "value": "0.2-0.25",
+    "value": "1-1.25",
     "category": "Miscellaneous"
   },
   "Shining Halo": {
-    "value": "0.15-0.2",
+    "value": "0.2-0.25",
     "category": "Miscellaneous"
   },
   "Prehistoric Boar": {
@@ -885,7 +893,7 @@
     "category": "Miscellaneous"
   },
   "Lightning": {
-    "value": "0.05-0.1",
+    "value": "1-1.5",
     "category": "Miscellaneous"
   },
   "Saturn": {
@@ -901,7 +909,7 @@
     "category": "Miscellaneous"
   },
   "Waxing Crescent Moon": {
-    "value": "0.05-0.1",
+    "value": "0.25-0.33",
     "category": "Miscellaneous"
   },
   "Wishbone": {
@@ -917,7 +925,7 @@
     "category": "Miscellaneous"
   },
   "Shrugging Heart": {
-    "value": "0.05-0.08",
+    "value": "0.33-0.75",
     "category": "Miscellaneous"
   },
   "Standing Beekeeper": {
@@ -929,7 +937,7 @@
     "category": "Miscellaneous"
   },
   "Barcode": {
-    "value": "0.03-0.05",
+    "value": "0.33-0.75",
     "category": "Miscellaneous"
   },
   "Doodle S": {
@@ -957,11 +965,11 @@
     "category": "Miscellaneous"
   },
   "Pink Chair": {
-    "value": "0.03-0.05",
+    "value": "0.33-0.75",
     "category": "Miscellaneous"
   },
   "Pink Cupcake": {
-    "value": "0.03-0.05",
+    "value": "0.33-0.75",
     "category": "Miscellaneous"
   },
   "Red Palm Hand": {
@@ -997,7 +1005,7 @@
     "category": "Miscellaneous"
   },
   "Window": {
-    "value": "0.03-0.05",
+    "value": "0.2-0.25",
     "category": "Miscellaneous"
   },
   "Yellow Right Arrow": {
@@ -1129,7 +1137,7 @@
     "category": "Miscellaneous"
   },
   "Traffic Light": {
-    "value": "0-0.03",
+    "value": "0.15-0.2",
     "category": "Miscellaneous"
   },
   "Yellow Coffee Mug": {
@@ -1202,6 +1210,6 @@
   },
   "Smoking PoP (Planter Of Plenty)": {
     "category": "Services",
-    "value": "0.75-1"
+    "value": 1
   }
 }
