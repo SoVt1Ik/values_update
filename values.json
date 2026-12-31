@@ -53,7 +53,7 @@
   },
   "Hex Trim Hive Skin": {
     "category": "Hive Skins",
-    "value": "30-35"
+    "value": "18-21"
   },
   "Black Crowned Hive Skin": {
     "category": "Hive Skins",
@@ -104,7 +104,7 @@
     "category": "Hive Skins"
   },
   "Offline Voucher": {
-    "value": "11-12",
+    "value": "10-11",
     "category": "Vouchers"
   },
   "Bear Bee Voucher": {
@@ -124,7 +124,7 @@
     "category": "Vouchers"
   },
   "Ticket Voucher": {
-    "value": "0.7-0.8",
+    "value": "0.5-0.6",
     "category": "Vouchers"
   },
   "Round Basic Bee": {
@@ -140,7 +140,7 @@
     "category": "Bees"
   },
   "Drooping Stubborn Bee": {
-    "value": "0.66-1",
+    "value": "2-3",
     "category": "Bees"
   },
   "Flying Photon Bee": {
@@ -148,7 +148,7 @@
     "category": "Bees"
   },
   "Wobbly Looker Bee": {
-    "value": "0.66-1",
+    "value": "2-3",
     "category": "Bees"
   },
   "4-Pronged Vector Bee": {
@@ -196,11 +196,11 @@
     "category": "Bees"
   },
   "Stranded Sun Bear": {
-    "value": "13-14",
+    "value": "10-11",
     "category": "Bears"
   },
   "Glowering Gummy Bear": {
-    "value": "12-13",
+    "value": "8-9",
     "category": "Bears"
   },
   "Sitting Mother Bear": {
@@ -236,7 +236,7 @@
     "category": "Bears"
   },
   "Honey Bee Bear": {
-    "value": "0.33-0.75",
+    "value": "1.5-2",
     "category": "Bears"
   },
   "Panicked Science Bear": {
